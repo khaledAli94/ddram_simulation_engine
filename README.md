@@ -56,6 +56,8 @@ masked write  operation:
 ## Simplified State Diagram 
 ![](img/DRAM_FSM.png)
 
+## JEDEC Basic Timing Chart
+![](img/chart.svg)
 
 ## correct read/write operation sequence:
 ```mermaid
